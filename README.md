@@ -6,6 +6,8 @@ Status: early development. Nothing is usable yet.
 
 - How AI agents and contributors work here: [AGENTS.md](AGENTS.md)
 - How the project is run: [docs/workflow.md](docs/workflow.md)
+- How to contribute: [CONTRIBUTING.md](CONTRIBUTING.md)
+- How to report a vulnerability: [SECURITY.md](SECURITY.md)
 
 ## License
 
