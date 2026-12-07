@@ -8,7 +8,7 @@ How the maintainer and the AI team run Dukkan. Contributor rules live in [AGENTS
 |---|---|---|
 | Maintainer | Gamal | Scope, priorities, final review, merge, releases |
 | Pair developer | Claude Code (main session) | Code and tests, written together with the maintainer |
-| Product manager | `product-manager` agent | Draft specs in `docs/specs/` and draft Linear issues. The maintainer approves both. |
+| Product manager | `product-manager` agent, started with `/pm` | Draft specs in `docs/specs/` and draft Linear issues. The maintainer approves both. |
 | Tester | `qa-tester` agent | Checks each pull request against its acceptance criteria and writes missing tests. Edits test files only. |
 
 ## Tools
