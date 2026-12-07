@@ -26,11 +26,11 @@ Laravel Go is new and its APIs differ from Laravel PHP. Answer framework questio
 ## Workflow
 
 1. Work from a GitHub issue. One issue per pull request.
-2. Branch name: `<issue-id>-<short-slug>`.
+2. Branch from `main`. Branch name: `<issue-id>-<short-slug>`. Never branch from `develop` or `staging`.
 3. Write the failing test first, then the code.
 4. Run `make check` (lint, tests, vulnerability scan). See `make help` for every command.
 5. Commit with Conventional Commits and a DCO sign-off: `git commit -s`.
-6. Open the pull request with the template filled in and the issue linked.
+6. Open the pull request into `develop` with the template filled in and the issue linked. Never merge `develop` or `staging` into your branch.
 
 The work is done when:
 
